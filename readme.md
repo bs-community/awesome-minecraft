@@ -206,6 +206,7 @@
 ## Web Applications
 
 - [Blessing Skin Server](https://github.com/bs-community/blessing-skin-server) - A web application brings your custom skins back in offline Minecraft servers.
+- [Minellion Games](https://minelliongames.com/) - Free daily & unlimited Minecraft 1.21+ reverse-trivia browser game across 829 entities where rarer answers dig deeper toward Y-64 Bedrock.
 - [WorldEdit Golf](https://worldedit.golf/) - Challenge others in a competition to use WorldEdit in as few commands as possible.
 
 ## Softwares

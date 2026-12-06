@@ -207,6 +207,7 @@
 
 - [Blessing Skin Server](https://github.com/bs-community/blessing-skin-server) - A web application brings your custom skins back in offline Minecraft servers.
 - [WorldEdit Golf](https://worldedit.golf/) - Challenge others in a competition to use WorldEdit in as few commands as possible.
+- [MCSkinTools PFP Maker](https://mcskintools.com/minecraft-pfp-maker) - Browser-based Minecraft skin avatar renderer (Web); turns an existing skin PNG or public Java profile skin into a 2D or 3D 1024x1024 profile picture, free without sign-up.
 
 ## Softwares
 
@@ -262,3 +263,4 @@
 ## License
 
 [![CC0](http://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
+

@@ -88,6 +88,7 @@
 - [BetterFps](https://www.curseforge.com/minecraft/mc-mods/betterfps) - BetterFps is a Minecraft mod that add a few performance improvements.
 - [Sodium (for Fabric)](https://github.com/CaffeineMC/sodium-fabric) - A Fabric mod designed to improve frame rates and reduce micro-stutter.
 - [OptiFabric](https://www.curseforge.com/minecraft/mc-mods/optifabric) - A Fabric mod to allow Optifine to run using Fabric loader.
+- [ClientBench](https://clientbench.org/) - Open, reproducible FPS benchmarks of Minecraft Java clients and performance mods against vanilla, with raw frame-time data.
 
 ### Skins And Capes
 

@@ -207,6 +207,7 @@
 
 - [Blessing Skin Server](https://github.com/bs-community/blessing-skin-server) - A web application brings your custom skins back in offline Minecraft servers.
 - [WorldEdit Golf](https://worldedit.golf/) - Challenge others in a competition to use WorldEdit in as few commands as possible.
+- [Pixvael Minecraft Pixel Art Generator](https://pixvael.com/minecraft-pixel-art-generator) - Free browser-based image-to-Minecraft-block converter with 52 real blocks, material lists, and .litematic/.mcstructure/.schematic export.
 
 ## Softwares
 

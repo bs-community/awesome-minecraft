@@ -207,6 +207,7 @@
 
 - [Blessing Skin Server](https://github.com/bs-community/blessing-skin-server) - A web application brings your custom skins back in offline Minecraft servers.
 - [WorldEdit Golf](https://worldedit.golf/) - Challenge others in a competition to use WorldEdit in as few commands as possible.
+- [MC-Status](https://www.mc-status.com/) - Web-based Minecraft Java & Bedrock server status checker, 30-day uptime monitor, live banner generator, and free JSON status API. (Web, Multi-language)
 
 ## Softwares
 

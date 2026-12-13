@@ -55,6 +55,7 @@
 ### Indexes
 
 - [MCDOC](https://mcdoc.openm.tech/) - The Index of Minecraft Tools and Unlockers
+- [ModGG](https://modgg.com/) - Curated index of Minecraft mods, shaders, texture packs, datapacks, modpacks and guides organized by supported version, linking to official sources.
 
 ### Mod Libraries
 

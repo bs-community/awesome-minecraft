@@ -59,6 +59,7 @@
 ### Mod Libraries
 
 - [Modrinth](https://modrinth.com/) - Open source Minecraft mod library with powerful filtering.
+- [ModGG](https://modgg.com/) - Curated Minecraft resource index organized by supported version, linking to official sources.
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods) - The largest repository for Minecraft mods.
 
 ### Archives

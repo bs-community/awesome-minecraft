@@ -206,6 +206,7 @@
 ## Web Applications
 
 - [Blessing Skin Server](https://github.com/bs-community/blessing-skin-server) - A web application brings your custom skins back in offline Minecraft servers.
+- [OpenCraft](https://playopencraft.com/tools/schematic-viewer/) - Free browser-based 3D `.litematic`/`.schem`/`.nbt` schematic viewer, format converter, and 20 Minecraft 26.4 web utilities alongside a WebGL voxel sandbox (JavaScript / WebGL, browser).
 - [WorldEdit Golf](https://worldedit.golf/) - Challenge others in a competition to use WorldEdit in as few commands as possible.
 
 ## Softwares

@@ -249,6 +249,7 @@
 - [HMCL](https://github.com/huanghongxun/HMCL) - A powered Minecraft launcher that supports a lot of features.
 - [XMCL](https://github.com/Voxelum/x-minecraft-launcher) - X Minecraft Launcher (XMCL) is a modern Minecraft launcher that lets you manage your massive resources like modpacks, resource packs, mods and shader packs.
 - [Polymerium](https://github.com/d3ara1n/Polymerium) - 🐿️ A next-generation Minecraft instance manager that thinks differently about game management.
+- [Shard](https://shardlauncher.com) - (Rust; Linux, Windows, macOS) Open-source launcher with Fabric, Quilt, Forge and NeoForge instances, a crash diagnoser that points to the broken mod, a JSON CLI and an MCP server.
 
 ## Development
 

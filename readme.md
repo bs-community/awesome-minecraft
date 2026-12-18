@@ -206,6 +206,7 @@
 ## Web Applications
 
 - [Blessing Skin Server](https://github.com/bs-community/blessing-skin-server) - A web application brings your custom skins back in offline Minecraft servers.
+- [MCCircle](https://mccircle.app/) - Free browser-based (TypeScript/Web) Minecraft circle, oval, 3D sphere, and dome blueprint generator with F3 coordinates and .litematic, .schem, and .mcstructure exports.
 - [WorldEdit Golf](https://worldedit.golf/) - Challenge others in a competition to use WorldEdit in as few commands as possible.
 
 ## Softwares

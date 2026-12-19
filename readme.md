@@ -206,6 +206,7 @@
 ## Web Applications
 
 - [Blessing Skin Server](https://github.com/bs-community/blessing-skin-server) - A web application brings your custom skins back in offline Minecraft servers.
+- [SchemKit](https://schemkit.com/) - Free browser-local 3D Minecraft schematic viewer, X/Y/Z layer slicer, and converter for .schem, .litematic, .nbt, .mcfunction, and Bedrock .mcstructure. (Web, TypeScript)
 - [WorldEdit Golf](https://worldedit.golf/) - Challenge others in a competition to use WorldEdit in as few commands as possible.
 
 ## Softwares

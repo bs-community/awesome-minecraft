@@ -241,6 +241,7 @@
 - [Amidst](https://github.com/toolbox4minecraft/amidst) - Display an overview of a Minecraft world, without actually creating it.
 - [Amulet](https://github.com/Amulet-Team/Amulet-Map-Editor) - Map viewer/editor.
 - [NBTEditor](https://github.com/Howaner/NBTEditor) - Edit NBT from .dat files.
+- [SeedHost](https://seedhost.org) - Desktop app that runs a Minecraft Java server on your own PC and hands the world between hosts with verified snapshots. (Windows and Linux, Electron)
 
 ### Launchers
 

@@ -249,6 +249,7 @@
 - [HMCL](https://github.com/huanghongxun/HMCL) - A powered Minecraft launcher that supports a lot of features.
 - [XMCL](https://github.com/Voxelum/x-minecraft-launcher) - X Minecraft Launcher (XMCL) is a modern Minecraft launcher that lets you manage your massive resources like modpacks, resource packs, mods and shader packs.
 - [Polymerium](https://github.com/d3ara1n/Polymerium) - 🐿️ A next-generation Minecraft instance manager that thinks differently about game management.
+- [ender](https://github.com/fatlard1993/ender-launcher) - A command-line Minecraft launcher and instance, mod and server manager, with a local web UI, a sandbox for the game, and undo for mod changes. Windows, macOS and Linux.
 
 ## Development
 

@@ -249,6 +249,7 @@
 - [HMCL](https://github.com/huanghongxun/HMCL) - A powered Minecraft launcher that supports a lot of features.
 - [XMCL](https://github.com/Voxelum/x-minecraft-launcher) - X Minecraft Launcher (XMCL) is a modern Minecraft launcher that lets you manage your massive resources like modpacks, resource packs, mods and shader packs.
 - [Polymerium](https://github.com/d3ara1n/Polymerium) - 🐿️ A next-generation Minecraft instance manager that thinks differently about game management.
+- [xd launcher](https://github.com/sqmok/xdlauncher) - A free, open-source launcher written in Rust with Tauri for Windows and Linux (Russian UI). Isolated instances, built-in Modrinth and CurseForge mod catalogs, one-click Fabric, Forge, NeoForge and OptiFine installs, automatic Java setup and a reversible FPS boost mode.
 
 ## Development
 

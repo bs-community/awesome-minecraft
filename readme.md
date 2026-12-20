@@ -206,6 +206,7 @@
 ## Web Applications
 
 - [Blessing Skin Server](https://github.com/bs-community/blessing-skin-server) - A web application brings your custom skins back in offline Minecraft servers.
+- [Minecraft Biome Finder](https://minecraftbiomefinder.com/) - Free seed map to find biomes and structures by seed for Java and Bedrock, with cave biomes and ore Y levels.
 - [WorldEdit Golf](https://worldedit.golf/) - Challenge others in a competition to use WorldEdit in as few commands as possible.
 
 ## Softwares

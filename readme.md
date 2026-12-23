@@ -183,6 +183,7 @@
 - [Connect](https://connect.minekube.com/) - Open shared Minecraft network for advertising public and local host servers.
 - [LuckPerms](https://luckperms.net/) - Manage permissions.
 - [CoreProtect](https://github.com/PlayPro/CoreProtect) - Log everything your players do. Literally 1984.
+- [VoteBridge](https://github.com/DevKayo/VoteBridge) - Vote reward plugin for Paper, Spigot, Folia, Velocity and BungeeCord with a built-in Votifier listener.
 
 ## Resource Packs
 

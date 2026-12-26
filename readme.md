@@ -241,6 +241,7 @@
 - [Amidst](https://github.com/toolbox4minecraft/amidst) - Display an overview of a Minecraft world, without actually creating it.
 - [Amulet](https://github.com/Amulet-Team/Amulet-Map-Editor) - Map viewer/editor.
 - [NBTEditor](https://github.com/Howaner/NBTEditor) - Edit NBT from .dat files.
+- [Modpack Manager](https://github.com/Kevfied/modpack-manager) - Build, load, and LAN-sync modpacks with friends; resolves mods, flags conflicts, and updates itself over LAN. (Windows Only)
 
 ### Launchers
 

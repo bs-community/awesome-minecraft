@@ -206,6 +206,7 @@
 ## Web Applications
 
 - [Blessing Skin Server](https://github.com/bs-community/blessing-skin-server) - A web application brings your custom skins back in offline Minecraft servers.
+- [NewMinecraftServers](https://newminecraftservers.net/) - Java and Bedrock Minecraft server list focused on newly launched servers, with live status checks, free web tools, and a public JSON API. (Web)
 - [WorldEdit Golf](https://worldedit.golf/) - Challenge others in a competition to use WorldEdit in as few commands as possible.
 
 ## Softwares

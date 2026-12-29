@@ -207,6 +207,7 @@
 
 - [Blessing Skin Server](https://github.com/bs-community/blessing-skin-server) - A web application brings your custom skins back in offline Minecraft servers.
 - [WorldEdit Golf](https://worldedit.golf/) - Challenge others in a competition to use WorldEdit in as few commands as possible.
+- [GameServerCalc Minecraft RAM Calculator](https://gameservercalc.com/minecraft-server-ram-calculator) - Free browser-based RAM and JVM heap (`-Xms`/`-Xmx`) sizing calculator for Vanilla, Paper, Forge, and Fabric Minecraft servers. (Web)
 
 ## Softwares
 

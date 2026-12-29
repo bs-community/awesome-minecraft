@@ -241,6 +241,7 @@
 - [Amidst](https://github.com/toolbox4minecraft/amidst) - Display an overview of a Minecraft world, without actually creating it.
 - [Amulet](https://github.com/Amulet-Team/Amulet-Map-Editor) - Map viewer/editor.
 - [NBTEditor](https://github.com/Howaner/NBTEditor) - Edit NBT from .dat files.
+- [Minecraft Modpack RAM Benchmarks](https://github.com/Kapesiv/minecraft-modpack-ram-benchmarks) - Open dataset of measured server RAM requirements across 395+ Forge, NeoForge, and Fabric modpacks.
 
 ### Launchers
 

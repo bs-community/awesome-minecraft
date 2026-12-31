@@ -51,6 +51,7 @@
 
 - [Minecraft Forums](https://www.minecraftforum.net/) - Official community forums, a great place to talk about the game.
 - [Planet Minecraft](https://www.planetminecraft.com/forums/) - Creative community fansite.
+- [마커스3 (구 한마포3)](https://mapo.zzo.kr/) - Korean Minecraft community with Modrinth-linked resources, a server list, and 14 free web tools including a crash report analyzer and NBT viewer.
 
 ### Indexes
 

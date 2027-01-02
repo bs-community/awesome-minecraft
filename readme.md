@@ -55,6 +55,7 @@
 ### Indexes
 
 - [MCDOC](https://mcdoc.openm.tech/) - The Index of Minecraft Tools and Unlockers
+- [CraftVault](https://craftvault.alwaysdata.net/) - Minecraft Java mod, modpack and shader guides, installation help and troubleshooting; check original sources, game versions and third-party download terms.
 
 ### Mod Libraries
 
